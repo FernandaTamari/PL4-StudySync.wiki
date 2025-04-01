@@ -1,4 +1,4 @@
-# Documentação do Projeto  
+# StudySync
 
 ## 1. Apresentação do Projeto  
 O StudySync é uma plataforma de estudos colaborativos onde estudantes podem compartilhar materiais de estudo, fazer perguntas e responder dúvidas de outros usuários. A motivação para o projeto vem da dificuldade que muitos alunos têm em encontrar conteúdos confiáveis e um ambiente de aprendizado interativo.  
