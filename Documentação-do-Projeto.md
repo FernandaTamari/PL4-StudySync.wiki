@@ -35,12 +35,7 @@ Com o avanço da educação online, muitos estudantes precisam de uma plataforma
 ## 6. Testes e Validação (não preencher)  
 ## 7. Instruções de Uso (não preencher)  
 ## 8. Considerações Finais (não preencher)  
-5. Enviar o link no e-Disciplinas
-Copiar o link do repositório (https://github.com/seuusuario/PL4-StudySync) e postar no e-Disciplinas com o seguinte comentário:
 
-markdown
-Copiar
-Editar
 ### Comentário sobre o pré-lab  
 - **Dificuldades**: Nenhuma grande dificuldade, apenas adaptação ao uso da Wiki no GitHub.  
 - **GitHub para documentação**: Achei interessante e útil para organizar as informações do projeto.  
